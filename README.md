@@ -3,5 +3,5 @@ looking for summer 2027 internships<br>
 
 learn more about me here:
 
-[![portfolio](./badges/portfolio.svg)](https://pawariya.github.io/)
+[![portfolio](./badges/portfolio-star.svg)](https://pawariya.github.io/)
 [![linkedin](./badges/linkedin.svg)](https://www.linkedin.com/in/pawariya/)
